@@ -41,7 +41,7 @@ export function Onboarding({ onConnected }: { onConnected: () => void }) {
             ORIGINX requests read-only access to Gmail and sends the content of emails you authorise to your configured ORIGINX server for header verification, risk scoring, and optional AI summarisation.
           </p>
           <p className="text-slate-400">
-            Email bodies and attachments are never stored on disk. Your Google access token is encrypted on the ORIGINX server, and you can revoke access and delete all data anytime from Settings.
+            Only senders, subjects, a short preview line and scan results are saved; full email text and attachments are not. Your Google access token is encrypted on the ORIGINX server, and you can revoke access and delete all data anytime from Settings.
           </p>
         </div>
 

@@ -15,13 +15,10 @@ Originx checks your Gmail for phishing and scams. Each email gets a risk score, 
 
 ## Before you install
 
-Originx has two parts: a Chrome extension, and a small server that **you run on your own computer**. You use your own Google and Anthropic keys, so nobody else gets your email.
-
-- **Privacy:** if you add an Anthropic API key, the text of each scanned email is sent to Anthropic for the summary. Without a key, the safety checks still work and nothing is sent to an AI. Email text is never saved; senders, subjects, scores and summaries are saved on your computer.
-- **Cost:** Originx is free. With Claude Haiku 5.5, AI use came to roughly $0.001 per email in one mailbox. You pay Anthropic directly.
-- **It can be wrong.** Green doesn't guarantee that an email is safe.
-
-You need Chrome, [Python 3.11 or newer](https://www.python.org/downloads/) and a Google account. The commands below are for Windows PowerShell.
+- **You need:** Chrome, [Python 3.11 or newer](https://www.python.org/downloads/), a Google account and a Windows PC. Originx runs a small server on your own computer.
+- **Your privacy:** the developer never receives your email. If you add an Anthropic key for AI summaries, email text is sent to Anthropic. Your computer saves senders, subjects, short previews and results, but not full emails.
+- **Cost:** free, apart from optional AI use (about $1 per 1,000 emails with Claude Haiku 5.5).
+- Originx can make mistakes, so stay careful even when an email is green.
 
 ## Install
 

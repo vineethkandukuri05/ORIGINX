@@ -72,5 +72,6 @@ Tests: `C:\ox-venv\Scripts\python -m pytest -q`
 
 ## Data kept
 
-Sender, subject, date, Gmail ids, the score, evidence and AI summary. Email bodies and attachments are never stored.
+Sender, subject, date, Gmail's short preview line, Gmail ids, the score, evidence and AI summary. Full email bodies and attachments are never stored.
+With an Anthropic key set, the text of each scanned email (shortened if long) is sent to Anthropic for the summary.
 Google refresh tokens are encrypted with `FERNET_KEY`. **Delete my data** in the extension revokes Google access and deletes everything.
