@@ -62,7 +62,7 @@ export function Settings({
     setError(null);
     const reply = await send({ type: "scan/backfill", action: "start" });
     setBusy(false);
-    if (reply.ok) setNotice("Scanning of existing emails started. Follow progress in Scan Activity.");
+    if (reply.ok) setNotice("Scanning of existing emails started. Follow progress in Activity.");
     else setError(reply.error);
   };
 
@@ -126,7 +126,7 @@ export function Settings({
 
       <div className="rounded-xl border border-navy-700 bg-navy-900 p-4">
         <p className="text-sm font-medium text-slate-100">Existing emails</p>
-        <p className="mt-0.5 text-xs text-slate-400">Scan the messages already in your mailbox. Pause or resume it in Scan Activity.</p>
+        <p className="mt-0.5 text-xs text-slate-400">Scan the messages already in your mailbox. Pause or resume it in Activity.</p>
         <button type="button" onClick={scanExisting} disabled={busy}
           className="mt-3 rounded-lg border border-navy-600 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-navy-800 disabled:opacity-50">
           Scan existing emails
